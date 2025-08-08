@@ -42,15 +42,15 @@ export default function HeroSection() {
             </a>
           </div>
 
-          <div className="flex justify-center space-x-6">
-            <a href="mailto:eskhmelev@gmail.com" className="text-gray-500 hover:text-primary text-2xl transition-colors" data-testid="link-email">
-              <Mail />
+          <div className="flex justify-center items-center space-x-6">
+            <a href="mailto:eskhmelev@gmail.com" className="text-gray-500 hover:text-primary text-2xl transition-colors flex items-center justify-center" data-testid="link-email">
+              <Mail className="w-6 h-6" />
             </a>
-            <a href="#" className="text-gray-500 hover:text-primary text-2xl transition-colors" data-testid="link-linkedin">
-              <i className="fab fa-linkedin"></i>
+            <a href="#" className="text-gray-500 hover:text-primary text-2xl transition-colors flex items-center justify-center" data-testid="link-linkedin">
+              <i className="fab fa-linkedin text-2xl"></i>
             </a>
-            <a href="#" className="text-gray-500 hover:text-primary text-2xl transition-colors" data-testid="link-github">
-              <i className="fab fa-github"></i>
+            <a href="#" className="text-gray-500 hover:text-primary text-2xl transition-colors flex items-center justify-center" data-testid="link-github">
+              <i className="fab fa-github text-2xl"></i>
             </a>
           </div>
         </div>

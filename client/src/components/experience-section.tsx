@@ -33,6 +33,23 @@ export default function ExperienceSection() {
               </div>
             </div>
 
+            {/* Education - Integrationskurs */}
+            <div className="relative mb-12 md:ml-16" data-testid="experience-education">
+              <div className="absolute -left-20 top-6 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow-lg hidden md:block"></div>
+              <div className="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-300">
+                <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                  <div>
+                    <h3 className="text-xl font-semibold text-gray-900">Integrationskurs Deutsch</h3>
+                    <p className="text-blue-600 font-medium">VHS, AAW, Sprachakademie</p>
+                  </div>
+                  <span className="bg-blue-500 text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit">02.2023 - 09.2024</span>
+                </div>
+                <p className="text-gray-600">
+                  Abschluss mit Zertifikat A2 - Grundlagen der deutschen Sprache und Kultur.
+                </p>
+              </div>
+            </div>
+
             {/* Previous Position */}
             <div className="relative mb-12 md:ml-16" data-testid="experience-kaidi">
               <div className="absolute -left-20 top-6 w-4 h-4 bg-gray-400 rounded-full border-4 border-white shadow-lg hidden md:block"></div>
@@ -78,22 +95,7 @@ export default function ExperienceSection() {
               </div>
             </div>
 
-            {/* Education */}
-            <div className="relative md:ml-16" data-testid="experience-education">
-              <div className="absolute -left-20 top-6 w-4 h-4 bg-gray-400 rounded-full border-4 border-white shadow-lg hidden md:block"></div>
-              <div className="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-300">
-                <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
-                  <div>
-                    <h3 className="text-xl font-semibold text-gray-900">Integrationskurs Deutsch</h3>
-                    <p className="text-blue-600 font-medium">VHS, AAW, Sprachakademie</p>
-                  </div>
-                  <span className="bg-blue-500 text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit">02.2023 - 09.2024</span>
-                </div>
-                <p className="text-gray-600">
-                  Abschluss mit Zertifikat A2 - Grundlagen der deutschen Sprache und Kultur.
-                </p>
-              </div>
-            </div>
+
           </div>
         </div>
       </div>
