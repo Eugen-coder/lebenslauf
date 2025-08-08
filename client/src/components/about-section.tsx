@@ -21,7 +21,7 @@ export default function AboutSection() {
                 </div>
                 <div className="flex items-center" data-testid="info-family">
                   <Heart className="text-primary w-6 mr-3" />
-                  <span>Verheiratet, zwei Kinder</span>
+                  <span>Verheiratet, zwei Kinder, Ukrainisch</span>
                 </div>
                 <div className="flex items-center" data-testid="info-nationality">
                   <Flag className="text-primary w-6 mr-3" />
@@ -39,7 +39,7 @@ export default function AboutSection() {
                 </div>
                 <div className="flex justify-between items-center" data-testid="language-ukrainian">
                   <span className="font-medium">Ukrainisch</span>
-                  <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Fließend</span>
+                  <span className="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">B2</span>
                 </div>
                 <div className="flex justify-between items-center" data-testid="language-german">
                   <span className="font-medium">Deutsch</span>
