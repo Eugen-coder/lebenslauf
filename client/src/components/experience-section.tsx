@@ -11,24 +11,24 @@ export default function ExperienceSection() {
             
             {/* Current Position */}
             <div className="relative mb-12 md:ml-16" data-testid="experience-current">
-              <div className="absolute -left-20 top-6 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-lg hidden md:block"></div>
-              <div className="bg-primary/5 p-6 rounded-xl border-l-4 border-primary">
+              <div className="absolute -left-20 top-6 w-4 h-4 bg-blue-500 rounded-full border-4 border-white shadow-lg hidden md:block"></div>
+              <div className="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-300">
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
                   <div>
                     <h3 className="text-xl font-semibold text-gray-900">Full Stack Developer</h3>
-                    <p className="text-primary font-medium">AIT TR GmbH, Berlin</p>
+                    <p className="text-blue-600 font-medium">AIT TR GmbH, Berlin</p>
                   </div>
-                  <span className="bg-primary text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit">01.2025 - 08.2025</span>
+                  <span className="bg-blue-500 text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit">01.2025 - 08.2025</span>
                 </div>
                 <p className="text-gray-600 mb-4">
                   Weiterbildung zum Full Stack Developer mit Fokus auf moderne Web-Technologien.
                 </p>
                 <div className="flex flex-wrap gap-2">
-                  <span className="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Frontend</span>
-                  <span className="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Backend</span>
-                  <span className="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">React</span>
-                  <span className="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Java</span>
-                  <span className="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Teamprojekte</span>
+                  <span className="bg-white text-blue-600 border border-blue-300 px-3 py-1 rounded-full text-sm">Frontend</span>
+                  <span className="bg-white text-blue-600 border border-blue-300 px-3 py-1 rounded-full text-sm">Backend</span>
+                  <span className="bg-white text-blue-600 border border-blue-300 px-3 py-1 rounded-full text-sm">React</span>
+                  <span className="bg-white text-blue-600 border border-blue-300 px-3 py-1 rounded-full text-sm">Java</span>
+                  <span className="bg-white text-blue-600 border border-blue-300 px-3 py-1 rounded-full text-sm">Teamprojekte</span>
                 </div>
               </div>
             </div>
