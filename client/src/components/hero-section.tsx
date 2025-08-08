@@ -1,5 +1,5 @@
 import { Download, Mail } from "lucide-react";
-import avatarPath from "@assets/avatar_1754638307102.jpg";
+import avatarPath from "@assets/IMG-20250713-WA0032_1754652302262.jpg";
 
 export default function HeroSection() {
   return (
