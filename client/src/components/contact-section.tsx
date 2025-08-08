@@ -2,7 +2,7 @@ import { useState } from "react";
 import { useMutation } from "@tanstack/react-query";
 import { useForm } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
-import { Mail, Phone, MapPin, Send } from "lucide-react";
+import { Mail, MapPin, Send } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
   Form,
@@ -83,15 +83,7 @@ export default function ContactSection() {
                   </div>
                 </div>
                 
-                <div className="flex items-center" data-testid="contact-phone">
-                  <div className="bg-primary text-white p-3 rounded-lg mr-4">
-                    <Phone className="w-5 h-5" />
-                  </div>
-                  <div>
-                    <p className="font-medium">Telefon</p>
-                    <a href="tel:+4915207743035" className="text-primary hover:underline">+49 152 0774 3035</a>
-                  </div>
-                </div>
+
                 
                 <div className="flex items-center" data-testid="contact-location">
                   <div className="bg-primary text-white p-3 rounded-lg mr-4">

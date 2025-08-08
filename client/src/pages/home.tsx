@@ -20,14 +20,11 @@ export default function Home() {
         <div className="container mx-auto px-6">
           <div className="max-w-4xl mx-auto text-center">
             <h3 className="text-2xl font-bold mb-4">Evgenii Khmelev</h3>
-            <p className="text-gray-400 mb-8">Full Stack Developer & UI/UX Designer</p>
+            <p className="text-gray-400 mb-8">Full Stack Developer</p>
             
             <div className="flex justify-center space-x-6 mb-8">
               <a href="mailto:eskhmelev@gmail.com" className="text-gray-400 hover:text-white text-xl transition-colors" data-testid="link-email-footer">
                 <i className="fas fa-envelope"></i>
-              </a>
-              <a href="tel:+4915207743035" className="text-gray-400 hover:text-white text-xl transition-colors" data-testid="link-phone-footer">
-                <i className="fas fa-phone"></i>
               </a>
               <a href="#" className="text-gray-400 hover:text-white text-xl transition-colors" data-testid="link-linkedin-footer">
                 <i className="fab fa-linkedin"></i>

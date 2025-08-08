@@ -1,4 +1,4 @@
-import { Download, Mail, Phone } from "lucide-react";
+import { Download, Mail } from "lucide-react";
 import avatarPath from "@assets/avatar_1754638307102.jpg";
 
 export default function HeroSection() {
@@ -17,7 +17,7 @@ export default function HeroSection() {
             Evgenii Khmelev
           </h1>
           <p className="text-xl md:text-2xl text-gray-600 mb-8 font-light" data-testid="text-title">
-            Full Stack Developer & UI/UX Designer
+            Full Stack Developer
           </p>
           <p className="text-lg text-gray-500 mb-12 max-w-2xl mx-auto" data-testid="text-description">
             Leidenschaftlicher Entwickler mit Erfahrung in Frontend, Backend und modernen Web-Technologien. 
@@ -45,9 +45,6 @@ export default function HeroSection() {
           <div className="flex justify-center space-x-6">
             <a href="mailto:eskhmelev@gmail.com" className="text-gray-500 hover:text-primary text-2xl transition-colors" data-testid="link-email">
               <Mail />
-            </a>
-            <a href="tel:+4915207743035" className="text-gray-500 hover:text-primary text-2xl transition-colors" data-testid="link-phone">
-              <Phone />
             </a>
             <a href="#" className="text-gray-500 hover:text-primary text-2xl transition-colors" data-testid="link-linkedin">
               <i className="fab fa-linkedin"></i>

@@ -19,6 +19,7 @@ export class MemStorage implements IStorage {
       ...insertMessage,
       id,
       createdAt: new Date(),
+      subject: insertMessage.subject || null,
     };
     this.contactMessages.set(id, message);
     return message;
