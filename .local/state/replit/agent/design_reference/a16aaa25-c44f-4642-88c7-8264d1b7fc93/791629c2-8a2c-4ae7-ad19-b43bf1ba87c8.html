@@ -1,0 +1,601 @@
+<html lang="de" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Evgenii Khmelev - Full Stack Developer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        'inter': ['Inter', 'system-ui', 'sans-serif'],
+                    },
+                    colors: {
+                        'primary': '#2563eb',
+                        'secondary': '#1e40af',
+                        'accent': '#3b82f6',
+                    }
+                }
+            }
+        };
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="font-inter bg-white text-gray-900 leading-relaxed">
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full bg-white/90 backdrop-blur-md z-50 border-b border-gray-100">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <h1 class="text-xl font-bold text-primary">Evgenii Khmelev</h1>
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="text-gray-600 hover:text-primary transition-colors">Über mich</a>
+                    <a href="#skills" class="text-gray-600 hover:text-primary transition-colors">Fähigkeiten</a>
+                    <a href="#experience" class="text-gray-600 hover:text-primary transition-colors">Erfahrung</a>
+                    <a href="#contact" class="text-gray-600 hover:text-primary transition-colors">Kontakt</a>
+                </div>
+                <button class="md:hidden text-gray-600" onclick="toggleMobileMenu()">
+                    <i class="fas fa-bars text-xl"></i>
+                </button>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-6 py-4 space-y-4">
+                <a href="#about" class="block text-gray-600 hover:text-primary transition-colors">Über mich</a>
+                <a href="#skills" class="block text-gray-600 hover:text-primary transition-colors">Fähigkeiten</a>
+                <a href="#experience" class="block text-gray-600 hover:text-primary transition-colors">Erfahrung</a>
+                <a href="#contact" class="block text-gray-600 hover:text-primary transition-colors">Kontakt</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="min-h-screen flex items-center justify-center bg-gradient-to-br from-slate-50 to-blue-50 pt-20">
+        <div class="container mx-auto px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <!-- Professional headshot of a man in business attire -->
+                <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&h=400" 
+                     alt="Evgenii Khmelev" 
+                     class="w-32 h-32 md:w-40 md:h-40 rounded-full mx-auto mb-8 object-cover shadow-2xl ring-4 ring-white transform hover:scale-105 transition-transform duration-300" 
+                     data-mock="true">
+                
+                <h1 class="text-4xl md:text-6xl font-bold text-gray-900 mb-4 animate-fade-in">
+                    Evgenii Khmelev
+                </h1>
+                <p class="text-xl md:text-2xl text-gray-600 mb-8 font-light">
+                    Full Stack Developer & UI/UX Designer
+                </p>
+                <p class="text-lg text-gray-500 mb-12 max-w-2xl mx-auto">
+                    Leidenschaftlicher Entwickler mit Erfahrung in Frontend, Backend und modernen Web-Technologien. 
+                    Derzeit in Weiterbildung zum Full Stack Developer bei AIT TR GmbH Berlin.
+                </p>
+                
+                <div class="flex flex-col sm:flex-row gap-4 justify-center items-center mb-12">
+                    <a href="#contact" class="bg-primary text-white px-8 py-3 rounded-lg font-medium hover:bg-secondary transform hover:scale-105 transition-all duration-200 shadow-lg">
+                        Kontakt aufnehmen
+                    </a>
+                    <a href="#" class="border-2 border-primary text-primary px-8 py-3 rounded-lg font-medium hover:bg-primary hover:text-white transition-all duration-200" data-implementation="Should download PDF resume">
+                        <i class="fas fa-download mr-2"></i>
+                        Lebenslauf herunterladen
+                    </a>
+                </div>
+
+                <div class="flex justify-center space-x-6">
+                    <a href="mailto:eskhmelev@gmail.com" class="text-gray-500 hover:text-primary text-2xl transition-colors">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+4915207743035" class="text-gray-500 hover:text-primary text-2xl transition-colors">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-primary text-2xl transition-colors" data-mock="true">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="text-gray-500 hover:text-primary text-2xl transition-colors" data-mock="true">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Über mich</h2>
+                
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800">Persönliche Informationen</h3>
+                        <div class="space-y-4">
+                            <div class="flex items-center">
+                                <i class="fas fa-map-marker-alt text-primary w-6"></i>
+                                <span class="ml-3">Ettlingen 76275, Deutschland</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-birthday-cake text-primary w-6"></i>
+                                <span class="ml-3">15. März 1980</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-heart text-primary w-6"></i>
+                                <span class="ml-3">Verheiratet, zwei Kinder</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="fas fa-flag text-primary w-6"></i>
+                                <span class="ml-3">Russische Staatsangehörigkeit</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-6 text-gray-800">Sprachen</h3>
+                        <div class="space-y-4">
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium">Russisch</span>
+                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">Muttersprache</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium">Ukrainisch</span>
+                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Fließend</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium">Deutsch</span>
+                                <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">A2</span>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span class="font-medium">Englisch</span>
+                                <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">A2</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Fähigkeiten</h2>
+            
+            <div class="max-w-6xl mx-auto">
+                <div class="grid md:grid-cols-3 gap-8">
+                    <!-- Frontend -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-1">
+                        <div class="text-center mb-6">
+                            <i class="fas fa-code text-4xl text-primary mb-4"></i>
+                            <h3 class="text-xl font-semibold">Frontend</h3>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span>HTML/CSS</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>JavaScript</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>React</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>TypeScript</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-1">
+                        <div class="text-center mb-6">
+                            <i class="fas fa-server text-4xl text-primary mb-4"></i>
+                            <h3 class="text-xl font-semibold">Backend</h3>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span>Java</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>SQL</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Docker</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 65%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Postman</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 70%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Design & Tools -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg hover:shadow-xl transition-shadow duration-300 transform hover:-translate-y-1">
+                        <div class="text-center mb-6">
+                            <i class="fas fa-palette text-4xl text-primary mb-4"></i>
+                            <h3 class="text-xl font-semibold">Design & Tools</h3>
+                        </div>
+                        <div class="space-y-3">
+                            <div class="flex justify-between items-center">
+                                <span>UI/UX Design</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Figma</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 80%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Git/GitHub</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 75%"></div>
+                                </div>
+                            </div>
+                            <div class="flex justify-between items-center">
+                                <span>Inkscape</span>
+                                <div class="w-24 bg-gray-200 rounded-full h-2">
+                                    <div class="bg-primary h-2 rounded-full" style="width: 90%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Additional Skills -->
+                <div class="mt-12 text-center">
+                    <h3 class="text-xl font-semibold mb-6">Weitere Technologien</h3>
+                    <div class="flex flex-wrap justify-center gap-3">
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">Next.js</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">Tailwind CSS</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">Vite</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">VSCode</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">IntelliJ IDEA</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">Beekeeper</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">WordPress</span>
+                        <span class="bg-blue-100 text-blue-800 px-4 py-2 rounded-full text-sm font-medium">Microsoft Office</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="py-20 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Berufserfahrung</h2>
+            
+            <div class="max-w-4xl mx-auto">
+                <div class="relative">
+                    <!-- Timeline line -->
+                    <div class="absolute left-8 top-0 bottom-0 w-0.5 bg-primary hidden md:block"></div>
+                    
+                    <!-- Current Position -->
+                    <div class="relative mb-12 md:ml-16">
+                        <div class="absolute -left-20 top-6 w-4 h-4 bg-primary rounded-full border-4 border-white shadow-lg hidden md:block"></div>
+                        <div class="bg-primary/5 p-6 rounded-xl border-l-4 border-primary">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-gray-900">Full Stack Developer</h3>
+                                    <p class="text-primary font-medium">AIT TR GmbH, Berlin</p>
+                                </div>
+                                <span class="bg-primary text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit">01.2025 - 08.2025</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">
+                                Weiterbildung zum Full Stack Developer mit Fokus auf moderne Web-Technologien.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Frontend</span>
+                                <span class="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Backend</span>
+                                <span class="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">React</span>
+                                <span class="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Java</span>
+                                <span class="bg-white text-primary border border-primary px-3 py-1 rounded-full text-sm">Teamprojekte</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Previous Position -->
+                    <div class="relative mb-12 md:ml-16">
+                        <div class="absolute -left-20 top-6 w-4 h-4 bg-gray-400 rounded-full border-4 border-white shadow-lg hidden md:block"></div>
+                        <div class="bg-gray-50 p-6 rounded-xl border-l-4 border-gray-300">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-gray-900">Lagerverwalter & Content-Manager</h3>
+                                    <p class="text-gray-600 font-medium">Online-Shop "Kaidi", Odessa</p>
+                                </div>
+                                <span class="bg-gray-500 text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit">11.2010 - 06.2022</span>
+                            </div>
+                            <p class="text-gray-600 mb-4">
+                                Buchhaltung, Lieferung, Inventur, Wareneingang. Produktfotografie und Content-Management für Online-Shop.
+                            </p>
+                            <div class="flex flex-wrap gap-2">
+                                <span class="bg-white text-gray-600 border border-gray-300 px-3 py-1 rounded-full text-sm">Lagerverwaltung</span>
+                                <span class="bg-white text-gray-600 border border-gray-300 px-3 py-1 rounded-full text-sm">Content-Management</span>
+                                <span class="bg-white text-gray-600 border border-gray-300 px-3 py-1 rounded-full text-sm">WordPress</span>
+                                <span class="bg-white text-gray-600 border border-gray-300 px-3 py-1 rounded-full text-sm">Fotografie</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Education -->
+                    <div class="relative mb-12 md:ml-16">
+                        <div class="absolute -left-20 top-6 w-4 h-4 bg-gray-400 rounded-full border-4 border-white shadow-lg hidden md:block"></div>
+                        <div class="bg-blue-50 p-6 rounded-xl border-l-4 border-blue-300">
+                            <div class="flex flex-col md:flex-row md:justify-between md:items-start mb-4">
+                                <div>
+                                    <h3 class="text-xl font-semibold text-gray-900">Integrationskurs Deutsch</h3>
+                                    <p class="text-blue-600 font-medium">VHS, AAW, Sprachakademie</p>
+                                </div>
+                                <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm mt-2 md:mt-0 w-fit">02.2023 - 09.2024</span>
+                            </div>
+                            <p class="text-gray-600">
+                                Abschluss mit Zertifikat A2 - Grundlagen der deutschen Sprache und Kultur.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Previous Roles Summary -->
+                    <div class="relative md:ml-16">
+                        <div class="absolute -left-20 top-6 w-4 h-4 bg-gray-400 rounded-full border-4 border-white shadow-lg hidden md:block"></div>
+                        <div class="bg-gray-50 p-6 rounded-xl border-l-4 border-gray-300">
+                            <h3 class="text-xl font-semibold text-gray-900 mb-4">Weitere Berufserfahrung</h3>
+                            <div class="space-y-3 text-gray-600">
+                                <div>
+                                    <span class="font-medium">Regional Manager</span> - OJSC Plant "Ilyichevsky", Odessa (2008-2009)
+                                </div>
+                                <div>
+                                    <span class="font-medium">Gebietsleiter</span> - Caraway Foods (2005-2007)
+                                </div>
+                                <div>
+                                    <span class="font-medium">Supervisor</span> - Caraway Foods (2004-2005)
+                                </div>
+                                <div>
+                                    <span class="font-medium">Handelsvertreter</span> - Caraway Foods (2003-2004)
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-3xl md:text-4xl font-bold text-center mb-16">Kontakt</h2>
+                
+                <div class="grid md:grid-cols-2 gap-12">
+                    <!-- Contact Info -->
+                    <div>
+                        <h3 class="text-2xl font-semibold mb-8">Lassen Sie uns sprechen</h3>
+                        <p class="text-gray-600 mb-8">
+                            Ich freue mich über Ihre Nachricht und neue berufliche Möglichkeiten. 
+                            Kontaktieren Sie mich gerne für Projekte oder Kooperationen.
+                        </p>
+                        
+                        <div class="space-y-6">
+                            <div class="flex items-center">
+                                <div class="bg-primary text-white p-3 rounded-lg mr-4">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">E-Mail</p>
+                                    <a href="mailto:eskhmelev@gmail.com" class="text-primary hover:underline">eskhmelev@gmail.com</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="bg-primary text-white p-3 rounded-lg mr-4">
+                                    <i class="fas fa-phone"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">Telefon</p>
+                                    <a href="tel:+4915207743035" class="text-primary hover:underline">+49 152 0774 3035</a>
+                                </div>
+                            </div>
+                            
+                            <div class="flex items-center">
+                                <div class="bg-primary text-white p-3 rounded-lg mr-4">
+                                    <i class="fas fa-map-marker-alt"></i>
+                                </div>
+                                <div>
+                                    <p class="font-medium">Standort</p>
+                                    <p class="text-gray-600">Ettlingen 76275, Deutschland</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="bg-white p-8 rounded-xl shadow-lg">
+                        <h3 class="text-xl font-semibold mb-6">Nachricht senden</h3>
+                        <form data-implementation="Should validate and send email">
+                            <div class="space-y-6">
+                                <div>
+                                    <label for="name" class="block text-sm font-medium text-gray-700 mb-2">Name *</label>
+                                    <input 
+                                        type="text" 
+                                        id="name" 
+                                        name="name" 
+                                        required
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+                                        placeholder="Ihr vollständiger Name"
+                                        data-mock="true"
+                                    >
+                                </div>
+                                
+                                <div>
+                                    <label for="email" class="block text-sm font-medium text-gray-700 mb-2">E-Mail *</label>
+                                    <input 
+                                        type="email" 
+                                        id="email" 
+                                        name="email" 
+                                        required
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+                                        placeholder="ihre.email@beispiel.de"
+                                        data-mock="true"
+                                    >
+                                </div>
+                                
+                                <div>
+                                    <label for="subject" class="block text-sm font-medium text-gray-700 mb-2">Betreff</label>
+                                    <input 
+                                        type="text" 
+                                        id="subject" 
+                                        name="subject"
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+                                        placeholder="Betreff Ihrer Nachricht"
+                                        data-mock="true"
+                                    >
+                                </div>
+                                
+                                <div>
+                                    <label for="message" class="block text-sm font-medium text-gray-700 mb-2">Nachricht *</label>
+                                    <textarea 
+                                        id="message" 
+                                        name="message" 
+                                        rows="5" 
+                                        required
+                                        class="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all resize-vertical"
+                                        placeholder="Ihre Nachricht..."
+                                        data-mock="true"
+                                    ></textarea>
+                                </div>
+                                
+                                <button 
+                                    type="submit" 
+                                    class="w-full bg-primary text-white py-3 px-6 rounded-lg font-medium hover:bg-secondary transform hover:scale-105 transition-all duration-200 shadow-lg"
+                                    data-event="click:handleSubmit"
+                                >
+                                    <i class="fas fa-paper-plane mr-2"></i>
+                                    Nachricht senden
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center">
+                <h3 class="text-2xl font-bold mb-4">Evgenii Khmelev</h3>
+                <p class="text-gray-400 mb-8">Full Stack Developer & UI/UX Designer</p>
+                
+                <div class="flex justify-center space-x-6 mb-8">
+                    <a href="mailto:eskhmelev@gmail.com" class="text-gray-400 hover:text-white text-xl transition-colors">
+                        <i class="fas fa-envelope"></i>
+                    </a>
+                    <a href="tel:+4915207743035" class="text-gray-400 hover:text-white text-xl transition-colors">
+                        <i class="fas fa-phone"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors" data-mock="true">
+                        <i class="fab fa-linkedin"></i>
+                    </a>
+                    <a href="#" class="text-gray-400 hover:text-white text-xl transition-colors" data-mock="true">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+                
+                <div class="border-t border-gray-700 pt-8">
+                    <p class="text-gray-400 text-sm">
+                        © 2025 Evgenii Khmelev. Alle Rechte vorbehalten.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        (function() {
+            // Mobile menu toggle
+            window.toggleMobileMenu = function() {
+                const menu = document.getElementById('mobile-menu');
+                menu.classList.toggle('hidden');
+            };
+
+            // Smooth scrolling for navigation links
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    const target = document.querySelector(this.getAttribute('href'));
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                    // Close mobile menu if open
+                    const mobileMenu = document.getElementById('mobile-menu');
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        mobileMenu.classList.add('hidden');
+                    }
+                });
+            });
+
+            // Form submission handler
+            const form = document.querySelector('form');
+            form?.addEventListener('submit', function(e) {
+                e.preventDefault();
+                // TODO: Implement form validation and email sending
+                alert('Vielen Dank für Ihre Nachricht! Ich werde mich bald bei Ihnen melden.');
+            });
+
+            // Intersection Observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe elements for animation
+            document.querySelectorAll('section').forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(section);
+            });
+
+            // Initial load animation
+            document.querySelector('#hero').style.opacity = '1';
+            document.querySelector('#hero').style.transform = 'translateY(0)';
+        })();
+    </script>
+</body>
+</html>
